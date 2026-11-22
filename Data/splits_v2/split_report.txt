@@ -1,0 +1,47 @@
+PARTICIÓN MURA POR PACIENTE
+
+     partition  n_patients  n_studies  n_images  n_normal_studies  n_abnormal_studies  pct_abnormal_studies
+train_internal        9507      11455     31350              7045                4410             38.498472
+  val_internal        1677       2002      5458              1235                 767             38.311688
+    test_final         783       1199      3197               661                 538             44.870726
+
+Distribución interna por región y etiqueta:
+     region  label label_name  train_internal_studies  val_internal_studies  total_internal_studies  val_internal_pct  train_internal_images  val_internal_images
+XR_SHOULDER      0     normal                    1161                   203                    1364         14.882698                   3602                  609
+XR_SHOULDER      1   abnormal                    1241                   216                    1457         14.824983                   3570                  598
+ XR_HUMERUS      0     normal                     271                    50                     321         15.576324                    566                  107
+ XR_HUMERUS      1   abnormal                     231                    40                     271         14.760148                    506                   93
+   XR_ELBOW      0     normal                     927                   167                    1094         15.265082                   2476                  449
+   XR_ELBOW      1   abnormal                     560                   100                     660         15.151515                   1693                  313
+ XR_FOREARM      0     normal                     504                    86                     590         14.576271                    992                  172
+ XR_FOREARM      1   abnormal                     245                    42                     287         14.634146                    559                  102
+   XR_WRIST      0     normal                    1825                   309                    2134         14.479850                   4947                  818
+   XR_WRIST      1   abnormal                    1131                   195                    1326         14.705882                   3400                  587
+    XR_HAND      0     normal                    1280                   217                    1497         14.495658                   3469                  590
+    XR_HAND      1   abnormal                     443                    78                     521         14.971209                   1263                  221
+  XR_FINGER      0     normal                    1077                   203                    1280         15.859375                   2638                  500
+  XR_FINGER      1   abnormal                     559                    96                     655         14.656489                   1669                  299
+
+Proporción real de validación interna:
+Pacientes: 14.9946 %
+Estudios: 14.8770 %
+Imágenes: 14.8283 %
+
+Comprobaciones superadas:
+- Rutas de imágenes existentes.
+- Estudios e imágenes sin rutas/identificadores repetidos.
+- Etiquetas coherentes con las carpetas de estudio.
+- Todos los estudios tienen imágenes listadas.
+- Ningún paciente compartido entre particiones.
+- Ningún estudio compartido entre particiones.
+- Ninguna ruta de imagen compartida entre particiones.
+- Siete regiones y ambas clases en cada partición.
+- Todos los estudios e imágenes quedan asignados.
+- valid original se mantiene íntegro como test_final.
+
+Límite de esta comprobación:
+No descarta imágenes idénticas con nombres distintos.
+La auditoría de duplicados por contenido es independiente.
+
+La estratificación usa un estudio representativo por paciente.
+La tabla informa la distribución real de TODOS sus estudios.

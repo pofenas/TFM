@@ -1,0 +1,13 @@
+{
+  "seed": 2026,
+  "validation_fraction": 0.15,
+  "grouping": "patient_id",
+  "stratification": "region_and_representative_patient_label",
+  "representative_label_rule": "first study after sorting by region and study_id",
+  "source_train": "/home/pofenas/UOC/TFM/Data/MURA-v1.1_files/train_labeled_studies.csv",
+  "source_test": "/home/pofenas/UOC/TFM/Data/MURA-v1.1_files/valid_labeled_studies.csv",
+  "train_internal_file": "/home/pofenas/UOC/TFM/Data/splits/train_internal.csv",
+  "val_internal_file": "/home/pofenas/UOC/TFM/Data/splits/val_internal.csv",
+  "test_final_file": "/home/pofenas/UOC/TFM/Data/splits/test_final.csv",
+  "validation_issues": []
+}

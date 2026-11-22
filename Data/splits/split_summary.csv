@@ -1,0 +1,4 @@
+partition,n_patients,n_studies,n_images,n_normal_studies,n_abnormal_studies,pct_abnormal_studies
+train_internal,9513,11424,11424,7027,4397,38.489145658263304
+val_internal,1671,2033,2033,1253,780,38.366945400885385
+test_final,783,1199,1199,661,538,44.87072560467056

@@ -1,0 +1,36 @@
+{
+  "script_version": "2.0",
+  "generated_at_utc": "2026-11-22T19:00:23.264632+00:00",
+  "seed": 2026,
+  "grouping": "patient_id",
+  "validation_target_fraction": 0.15,
+  "target_unit": "patients within representative strata",
+  "actual_validation_fractions": {
+    "patients": 0.14994635193133046,
+    "studies": 0.1487701567957197,
+    "images": 0.14828298196044337
+  },
+  "stratification": "representative region and label per patient",
+  "representative_study_rule": "First study sorted by explicit region order and numeric study number",
+  "region_order": [
+    "XR_SHOULDER",
+    "XR_HUMERUS",
+    "XR_ELBOW",
+    "XR_FOREARM",
+    "XR_WRIST",
+    "XR_HAND",
+    "XR_FINGER"
+  ],
+  "sampling_rule": "Round half up within each representative stratum; at least one patient in each internal partition",
+  "test_source": "valid original, unchanged",
+  "sources_sha256": {
+    "Data/MURA-v1.1_files/train_labeled_studies.csv": "f3d2db74e12dce27c94844fb788a8e26670014cc576172fa595eff8101caab61",
+    "Data/MURA-v1.1_files/train_image_paths.csv": "cf71ce1289fc27c97b150008649e65046ec464de15d2d2776cdcbe8c05d3b061",
+    "Data/MURA-v1.1_files/valid_labeled_studies.csv": "755643beb63dd1b3044c7558b639dd7f6d8dd938f2ca7b75949a5c336a35bd64",
+    "Data/MURA-v1.1_files/valid_image_paths.csv": "3b78d671e73d6abc4c68961d296db270d277bc7f5f71f4f07977a36fc43fd2bc"
+  },
+  "python_version": "3.14.4",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "integrity_scope": "File existence, unique listed paths, label consistency, complete assignment and no shared identifiers. No content-hash duplicate audit."
+}

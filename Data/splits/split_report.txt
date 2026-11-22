@@ -1,0 +1,28 @@
+Resumen de partición MURA
+
+     partition  n_patients  n_studies  n_images  n_normal_studies  n_abnormal_studies  pct_abnormal_studies
+train_internal        9513      11424     11424              7027                4397             38.489146
+  val_internal        1671       2033      2033              1253                 780             38.366945
+    test_final         783       1199      1199               661                 538             44.870726
+
+Distribución interna por región y etiqueta
+
+     region    label  train_internal_studies  val_internal_studies  total_internal_studies  val_internal_pct
+   XR_ELBOW   normal                     925                   169                    1094         15.447898
+   XR_ELBOW abnormal                     565                    95                     660         14.393939
+  XR_FINGER   normal                    1074                   206                    1280         16.093750
+  XR_FINGER abnormal                     551                   104                     655         15.877863
+    XR_HAND   normal                    1268                   229                    1497         15.297261
+    XR_HAND abnormal                     441                    80                     521         15.355086
+XR_SHOULDER   normal                    1162                   202                    1364         14.809384
+XR_SHOULDER abnormal                    1240                   217                    1457         14.893617
+   XR_WRIST   normal                    1822                   312                    2134         14.620431
+   XR_WRIST abnormal                    1129                   197                    1326         14.856712
+
+Validación de integridad
+
+- No se han detectado solapamientos de pacientes, estudios o imágenes entre particiones.
+
+La partición se ha realizado por paciente.
+Todos los estudios de un mismo paciente permanecen en la misma partición interna.
+La partición valid original de MURA se ha reservado íntegramente como test_final.
