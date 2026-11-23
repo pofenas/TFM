@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-11-23T18:20:32+01:00",
+  "python_version": "3.14.4",
+  "scope": "39993 images included in splits_v3_filtered; the 12 previously excluded images are not audited here",
+  "image_root": "/home/pofenas/UOC/TFM/Data/MURA-v1.1_files",
+  "method": "MD5 and SHA-256 of complete file bytes; SHA-256 candidate groups checked by direct byte comparison against a reference member",
+  "summary": {
+    "n_images": 39993,
+    "n_unique_sha256": 39988,
+    "n_duplicate_groups": 5,
+    "n_images_in_duplicate_groups": 10,
+    "n_redundant_copies": 5,
+    "n_cross_partition_groups": 3,
+    "n_cross_patient_groups": 4,
+    "n_cross_study_groups": 5,
+    "n_label_conflict_groups": 0
+  },
+  "definitions": {
+    "n_images_in_duplicate_groups": "All members of groups containing at least two files",
+    "n_redundant_copies": "Sum of group size minus one; descriptive count, not a deletion recommendation",
+    "n_matching_image_pairs": "Sum of count_a * count_b within shared groups"
+  },
+  "limitations": [
+    "Files identical at pixel level but encoded differently are not detected by this method.",
+    "Near-duplicates and transformed images are not assessed.",
+    "No automatic exclusions or partition changes are made."
+  ],
+  "input_sha256": {
+    "Results/T6_image_audit/image_content_metrics.csv": "b9d8730d90884e3bacac81600c7737af9cf0324aa8d39b2d0f7dafc448e66caf",
+    "Data/splits_v3_filtered/train_internal_images.csv": "ec7cda9bedac004b2374b1ce0cbaf300fed621c8534b115f32d1065f4d064ca2",
+    "Data/splits_v3_filtered/val_internal_images.csv": "be42462056ad6a03547ee196904dc5d86d70d7fdad305abdc1d1716eb2149a77",
+    "Data/splits_v3_filtered/test_final_images.csv": "1b0b9dc703d32799b0ae08971690ae3c2bfc816787ed44d6ce788eb4f7e25fdb"
+  }
+}

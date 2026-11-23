@@ -1,0 +1,15 @@
+﻿partition,region,n_images_original,n_proposed_exclusion,n_images_if_applied,n_studies_original,n_studies_affected,n_studies_would_be_empty
+train,XR_ELBOW,4931,0,4931,1754,0,0
+train,XR_FINGER,5106,1,5105,1935,1,0
+train,XR_FOREARM,1825,0,1825,877,0,0
+train,XR_HAND,5543,2,5541,2018,2,0
+train,XR_HUMERUS,1272,1,1271,592,1,0
+train,XR_SHOULDER,8379,5,8374,2821,5,0
+train,XR_WRIST,9752,2,9750,3460,2,0
+valid,XR_ELBOW,465,0,465,158,0,0
+valid,XR_FINGER,461,0,461,175,0,0
+valid,XR_FOREARM,301,0,301,133,0,0
+valid,XR_HAND,460,0,460,167,0,0
+valid,XR_HUMERUS,288,1,287,135,1,0
+valid,XR_SHOULDER,563,0,563,194,0,0
+valid,XR_WRIST,659,0,659,237,0,0

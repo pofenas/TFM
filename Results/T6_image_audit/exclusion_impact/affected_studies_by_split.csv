@@ -1,0 +1,13 @@
+﻿analysis_partition,study_key,original_partition,region,patient_id,label,n_images_original,n_proposed_exclusion,n_images_if_applied,would_be_empty
+test_final,patient11679|XR_HUMERUS|study1,valid,XR_HUMERUS,patient11679,0,4,1,3,False
+train_internal,patient00243|XR_SHOULDER|study1,train,XR_SHOULDER,patient00243,1,2,1,1,False
+train_internal,patient00620|XR_SHOULDER|study1,train,XR_SHOULDER,patient00620,1,4,1,3,False
+train_internal,patient01553|XR_SHOULDER|study1,train,XR_SHOULDER,patient01553,0,4,1,3,False
+train_internal,patient02661|XR_SHOULDER|study1,train,XR_SHOULDER,patient02661,0,3,1,2,False
+train_internal,patient04687|XR_FINGER|study1,train,XR_FINGER,patient04687,0,3,1,2,False
+train_internal,patient08610|XR_WRIST|study1,train,XR_WRIST,patient08610,0,2,1,1,False
+train_internal,patient10437|XR_HAND|study1,train,XR_HAND,patient10437,0,3,1,2,False
+train_internal,patient10593|XR_HAND|study1,train,XR_HAND,patient10593,0,2,1,1,False
+val_internal,patient01982|XR_SHOULDER|study1,train,XR_SHOULDER,patient01982,0,4,1,3,False
+val_internal,patient02720|XR_HUMERUS|study1,train,XR_HUMERUS,patient02720,1,4,1,3,False
+val_internal,patient08155|XR_WRIST|study1,train,XR_WRIST,patient08155,0,4,1,3,False

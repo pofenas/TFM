@@ -1,0 +1,3 @@
+same_patient,cross_partition,same_study,same_label,n_duplicate_pairs
+False,False,False,True,1
+True,False,True,True,10

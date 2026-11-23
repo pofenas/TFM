@@ -1,0 +1,6 @@
+﻿study_key,phash,n_images,image_paths
+patient01079|XR_SHOULDER|study1,d6783d94cac96562,2,Data/MURA-v1.1_files/train/XR_SHOULDER/patient01079/study1_positive/image1.png|Data/MURA-v1.1_files/train/XR_SHOULDER/patient01079/study1_positive/image3.png
+patient01182|XR_SHOULDER|study1,d5693d9512ca4ace,2,Data/MURA-v1.1_files/train/XR_SHOULDER/patient01182/study1_positive/image1.png|Data/MURA-v1.1_files/train/XR_SHOULDER/patient01182/study1_positive/image3.png
+patient01489|XR_SHOULDER|study1,d26d25313cb69a9a,2,Data/MURA-v1.1_files/train/XR_SHOULDER/patient01489/study1_negative/image2.png|Data/MURA-v1.1_files/train/XR_SHOULDER/patient01489/study1_negative/image3.png
+patient01552|XR_SHOULDER|study1,873c6047cf9a9a93,2,Data/MURA-v1.1_files/train/XR_SHOULDER/patient01552/study1_negative/image1.png|Data/MURA-v1.1_files/train/XR_SHOULDER/patient01552/study1_negative/image2.png
+patient05474|XR_ELBOW|study1,c06d1f943e933c96,2,Data/MURA-v1.1_files/train/XR_ELBOW/patient05474/study1_negative/image3.png|Data/MURA-v1.1_files/train/XR_ELBOW/patient05474/study1_negative/image7.png

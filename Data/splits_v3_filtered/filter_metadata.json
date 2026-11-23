@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-11-23T17:51:48+01:00",
+  "source_directory": "Data/splits_v2",
+  "output_directory": "Data/splits_v3_filtered",
+  "review_source": "Results/T6_image_audit/image_visual_review.csv",
+  "n_excluded": 12,
+  "n_images_after_filtering": 39993,
+  "patient_assignments_changed": false,
+  "study_labels_changed": false,
+  "original_images_modified": false,
+  "test_final_filtered": true,
+  "criterion": "Manual review: apparently_empty and decision=propose_exclusion",
+  "source_sha256": {
+    "Results/T6_image_audit/image_visual_review.csv": "0c09ef34b1193d34da6e6ca4598c65081b46916e9f5f87157cbfefbfadf2b626",
+    "Data/splits_v2/train_internal_images.csv": "1222c967c0373abc7cf754de832cc490374224c17c83e8b47fe5e6a9e0317a8c",
+    "Data/splits_v2/train_internal.csv": "43ea652dc8c3801571a71e0f90cf83fe335c3c5b97e14d27782f0a05d2d90516",
+    "Data/splits_v2/val_internal_images.csv": "6041c27dffd0c02bfefb6f89188115255563385f6dada50fb17295c74b1b339a",
+    "Data/splits_v2/val_internal.csv": "ff207be836d00139f7c5e73e6021db03ce61b87342311347b51be4be561c1cff",
+    "Data/splits_v2/test_final_images.csv": "5d612f86dc213d260176d869b638cada68804f270beb78fda7b4f870e98d940a",
+    "Data/splits_v2/test_final.csv": "fd140773fc2124a82cd422d9917caf6b77d162b1732a5d1a77570bc9aa230495"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-23T20:40:43.348166+01:00",
+  "status": "completed",
+  "source_splits": "/home/pofenas/UOC/TFM/Data/splits_v4_deduplicated",
+  "target_splits": "/home/pofenas/UOC/TFM/Data/splits_v5_perceptual_deduplicated",
+  "n_duplicate_pairs_resolved": 11,
+  "n_redundant_images_removed": 10,
+  "n_studies_excluded": 2,
+  "n_images_in_excluded_studies": 8,
+  "n_images_removed_total": 18,
+  "n_retained_images": 39967,
+  "decisions_sha256": null,
+  "notes": [
+    "Original images and splits_v4_deduplicated remain unchanged.",
+    "Same-study duplicates: one redundant copy removed; all distinct projections retained.",
+    "Cross-patient duplicate: both studies excluded because patient attribution is unreliable."
+  ]
+}

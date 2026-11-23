@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-11-23T19:10:08+01:00",
+  "status": "completed",
+  "input_file": "Results/T6_image_audit/point27/candidate_pairs_for_review.csv",
+  "input_sha256": "eaff2e2556bde06fe78e315a30ec3896929f6763d38b3cfa769f6a1e5cd38da5",
+  "filters": {
+    "finger_only": false,
+    "cross_partition_only": false,
+    "max_distance": 0,
+    "autocontrast": false
+  },
+  "n_pairs": 73,
+  "n_unique_images": 31,
+  "n_sheets": 19,
+  "pairs_per_sheet": 4,
+  "sort_order": "pHash ascending, cross-partition first, label discrepancy first, image keys",
+  "review_decisions": [
+    "pending",
+    "same_image",
+    "related_not_same_image",
+    "different_images",
+    "uncertain"
+  ],
+  "display": "EXIF transpose; grayscale; preserve aspect ratio; fit into panel; optional individual autocontrast; JPEG preview",
+  "notes": [
+    "Review candidates, not confirmed duplicates.",
+    "Panel scaling may hide fine differences.",
+    "Open originals for uncertain cases.",
+    "No original files or partitions were modified."
+  ]
+}

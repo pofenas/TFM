@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-23T20:22:16.047231+01:00",
+  "status": "visual_review_summarized",
+  "review_file": "/home/pofenas/UOC/TFM/Results/T6_image_audit/point27/visual_review_round2/visual_review_pairs.csv",
+  "n_pairs_reviewed": 99,
+  "n_different": 88,
+  "n_duplicate": 11,
+  "n_uncertain": 0,
+  "n_same_patient_duplicate_pairs": 10,
+  "n_cross_patient_duplicate_pairs": 1,
+  "n_cross_partition_duplicate_pairs": 0,
+  "note": "Duplicate means visually identical or an evident perceptual copy; patient identity and exclusion require further review",
+  "outputs": [
+    "decision_summary.csv",
+    "review_with_patient_context.csv",
+    "duplicate_pairs.csv",
+    "duplicate_pair_context.csv"
+  ]
+}

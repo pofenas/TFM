@@ -1,0 +1,5 @@
+﻿case_id,duplicate_groups,study_a,partition_a,n_images_a,study_b,partition_b,n_images_b,keep_study,exclude_study,criterion,approved,notes
+CASE_01,EXACT_00002,patient04009|XR_FINGER|study1,train_internal,4,patient04296|XR_FINGER|study1,train_internal,4,patient04009|XR_FINGER|study1,patient04296|XR_FINGER|study1,more_images_then_lexicographic,yes,
+CASE_02,EXACT_00004,patient06960|XR_WRIST|study2,train_internal,1,patient11359|XR_WRIST|study1,test_final,1,patient11359|XR_WRIST|study1,patient06960|XR_WRIST|study2,preserve_evaluation_partition,yes,
+CASE_03,EXACT_00005,patient07840|XR_WRIST|study1,train_internal,1,patient07840|XR_WRIST|study2,train_internal,3,patient07840|XR_WRIST|study2,patient07840|XR_WRIST|study1,more_images_then_lexicographic,yes,
+CASE_04,EXACT_00001|EXACT_00003,patient08556|XR_WRIST|study1,train_internal,2,patient08915|XR_WRIST|study1,val_internal,2,patient08915|XR_WRIST|study1,patient08556|XR_WRIST|study1,preserve_evaluation_partition,yes,

@@ -1,0 +1,4 @@
+﻿analysis_partition,n_images_original,n_proposed_exclusion,n_images_if_applied,n_studies_affected,n_studies_would_be_empty
+train_internal,31350,8,31342,8,0
+val_internal,5458,3,5455,3,0
+test_final,3197,1,3196,1,0

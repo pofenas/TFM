@@ -1,0 +1,13 @@
+﻿study_key,n_images,patient_id,region,partition,label
+patient00352|XR_SHOULDER|study1,4,patient00352,XR_SHOULDER,train_internal,1
+patient01079|XR_SHOULDER|study1,3,patient01079,XR_SHOULDER,train_internal,1
+patient01182|XR_SHOULDER|study1,3,patient01182,XR_SHOULDER,train_internal,1
+patient01489|XR_SHOULDER|study1,4,patient01489,XR_SHOULDER,val_internal,0
+patient01552|XR_SHOULDER|study1,4,patient01552,XR_SHOULDER,train_internal,0
+patient02242|XR_FOREARM|study1,4,patient02242,XR_FOREARM,train_internal,1
+patient02916|XR_HUMERUS|study2,3,patient02916,XR_HUMERUS,train_internal,0
+patient05080|XR_ELBOW|study1,7,patient05080,XR_ELBOW,train_internal,1
+patient05474|XR_ELBOW|study1,7,patient05474,XR_ELBOW,val_internal,0
+patient05900|XR_ELBOW|study1,4,patient05900,XR_ELBOW,val_internal,0
+patient06732|XR_WRIST|study1,4,patient06732,XR_WRIST,train_internal,1
+patient10207|XR_HAND|study1,3,patient10207,XR_HAND,train_internal,0

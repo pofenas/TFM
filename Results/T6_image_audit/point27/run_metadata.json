@@ -1,0 +1,44 @@
+{
+  "created_at": "2026-11-23T18:55:49+01:00",
+  "status": "completed",
+  "python_version": "3.14.4",
+  "pillow_version": "13.0.0",
+  "imagehash_version": "4.3.2",
+  "scope": "Filtered analysis images; no exclusions applied",
+  "hash_method": "ImageHash pHash",
+  "hash_size": 8,
+  "hash_bits": 64,
+  "highfreq_factor": 4,
+  "max_hamming_distance": 4,
+  "threshold_status": "Exploratory screening threshold; not a validated duplicate classification rule",
+  "preprocessing": "EXIF transpose followed by conversion to L; no autocontrast or additional normalization",
+  "search": "BK tree over all regions and partitions; all pairs within the specified radius, without a top-k limit",
+  "secondary_hash": "dHash 64 bits; recorded but not used to filter pairs",
+  "source_files_verified_against_point26": true,
+  "expected_exact_file_pairs": 5,
+  "summary": {
+    "n_images": 39993,
+    "n_candidate_pairs_all": 2111,
+    "n_exact_file_pairs": 5,
+    "n_nonexact_candidate_pairs": 2106,
+    "n_cross_partition_nonexact_pairs": 703,
+    "n_cross_patient_nonexact_pairs": 1849,
+    "n_label_conflict_nonexact_pairs": 694,
+    "n_unique_phashes": 39956
+  },
+  "limitations": [
+    "Candidates require visual review.",
+    "Identical perceptual hashes do not prove duplication.",
+    "Different encodings with identical rendered content may appear among nonexact-file candidates.",
+    "No systematic rotation, reflection, inversion or cropping search was performed.",
+    "Duplicates beyond the selected radius may be missed.",
+    "No images or patients were removed or reassigned."
+  ],
+  "input_sha256": {
+    "Results/T6_image_audit/image_content_metrics.csv": "b9d8730d90884e3bacac81600c7737af9cf0324aa8d39b2d0f7dafc448e66caf",
+    "Data/splits_v3_filtered/train_internal_images.csv": "ec7cda9bedac004b2374b1ce0cbaf300fed621c8534b115f32d1065f4d064ca2",
+    "Data/splits_v3_filtered/val_internal_images.csv": "be42462056ad6a03547ee196904dc5d86d70d7fdad305abdc1d1716eb2149a77",
+    "Data/splits_v3_filtered/test_final_images.csv": "1b0b9dc703d32799b0ae08971690ae3c2bfc816787ed44d6ce788eb4f7e25fdb",
+    "Results/T6_image_audit/point26/image_file_hashes.csv": "02cc60bc530439c4f8cb3759f4a5db9ac196a0c78e0be1526175866da7cb5996"
+  }
+}

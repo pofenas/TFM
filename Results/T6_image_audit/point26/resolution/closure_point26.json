@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-11-23T19:42:40.215467+01:00",
+  "status": "completed",
+  "source_splits": "/home/pofenas/UOC/TFM/Data/splits_v3_filtered",
+  "target_splits": "/home/pofenas/UOC/TFM/Data/splits_v4_deduplicated",
+  "n_excluded_studies": 4,
+  "n_excluded_images": 8,
+  "n_retained_images": 39985,
+  "n_exact_duplicate_groups_remaining": 0,
+  "conserved_studies_keep_all_filtered_images": true,
+  "decisions_sha256": "9bcecc54143d3836b74fe9eae73a64f267a8790ede4baf0785e6958821351ee3",
+  "source_hash_table_sha256": "02cc60bc530439c4f8cb3759f4a5db9ac196a0c78e0be1526175866da7cb5996",
+  "scope": "Exact file duplicates in the filtered dataset; perceptual candidates are outside this closure",
+  "outputs": [
+    "train_internal_images.csv",
+    "val_internal_images.csv",
+    "test_final_images.csv"
+  ],
+  "notes": [
+    "Original images and splits_v3_filtered unchanged.",
+    "Only image CSVs and available study CSVs were written.",
+    "Previous quality exclusions remain in force."
+  ]
+}

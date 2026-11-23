@@ -1,0 +1,2 @@
+﻿n_images,n_unique_sha256,n_duplicate_groups,n_images_in_duplicate_groups,n_redundant_copies,n_cross_partition_groups,n_cross_patient_groups,n_cross_study_groups,n_label_conflict_groups
+39993,39988,5,10,5,3,4,5,0

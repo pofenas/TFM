@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-23T20:00:11.118183+01:00",
+  "status": "sheets_generated",
+  "source_pairs_file": "/home/pofenas/UOC/TFM/Results/T6_image_audit/point27/candidate_pairs_for_review.csv",
+  "source_splits": "/home/pofenas/UOC/TFM/Data/splits_v4_deduplicated",
+  "image_identity_column": "image_path",
+  "finger_pairs_previously_reviewed": 1158,
+  "distance_zero_pairs_selected": 10,
+  "sampled_pairs_selected": 89,
+  "total_pairs_selected": 99,
+  "sample_per_region": 10,
+  "sample_distances": [
+    2,
+    4
+  ],
+  "seed": 20261123,
+  "selection_rule": "All non-finger phash-distance-0 pairs; up to 10 cross-partition-first pairs per region for phash distances 2 and 4",
+  "note": "Perceptual-hash proximity is a screening signal, not proof of duplication; visual review governs any exclusion",
+  "outputs": [
+    "visual_review_pairs.csv",
+    "distance_zero_pairs_pending.csv",
+    "sampled_distance_2_4_pairs.csv",
+    "selection_summary.csv",
+    "sheets/"
+  ]
+}

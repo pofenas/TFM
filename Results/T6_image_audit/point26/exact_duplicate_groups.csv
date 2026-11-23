@@ -1,0 +1,6 @@
+﻿duplicate_group,sha256,md5,file_size_bytes,n_images,n_redundant_copies,n_partitions,partitions,n_patients,n_studies,n_regions,n_labels,cross_partition,cross_patient,cross_study,label_conflict,byte_comparison_confirmed
+EXACT_00001,0d7e15d78f10061ccad6a7a5396a54d4b2018286d4825ec049423e88379870be,9834671226469b52e6b0ac94f516459d,77047,2,1,2,train_internal|val_internal,2,2,1,1,True,True,True,False,True
+EXACT_00002,1dacde5384315283fa8d95f4405aff1c4c18d0538154588889a429471e817707,603e8d33d576358322fd74c4c89d1724,79850,2,1,1,train_internal,2,2,1,1,False,True,True,False,True
+EXACT_00003,33e3dcaf7be00257aeb47c4f6c2acf7cba6e31f2d05ee22547ef32c7fccb7b40,8a7b517240d5d3499e0b8bd4f7fecbbb,74834,2,1,2,train_internal|val_internal,2,2,1,1,True,True,True,False,True
+EXACT_00004,75b3a08dbb08a3482c9ff2407f99019e2c7c8599fe06cabe99ffb33088e2f7c4,51fd0e97ff772b09f45cc11a821442aa,134701,2,1,2,train_internal|test_final,2,2,1,1,True,True,True,False,True
+EXACT_00005,98c3df47e3e90876e0fabb1e28ac8afa2b674754285d4fda3049bcd81ca93ac1,508f07fddfb6bfd186cd9b546c9f6a86,33135,2,1,1,train_internal,1,2,1,1,False,False,True,False,True

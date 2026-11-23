@@ -1,0 +1,4 @@
+﻿partition,n_images,n_images_in_duplicate_groups,n_duplicate_groups_present,n_images_in_cross_partition_groups
+train_internal,31342,7,5,3
+val_internal,5455,2,2,2
+test_final,3196,1,1,1

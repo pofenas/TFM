@@ -1,0 +1,21 @@
+{
+  "script": "audit_image_content.py",
+  "execution_date": "2026-11-23T17:02:23",
+  "input_metadata": "Results/metadata_images.csv",
+  "data_directory": "Data/MURA-v1.1_files",
+  "n_images_expected": 40005,
+  "n_images_analyzed": 40005,
+  "n_images_with_read_error": 0,
+  "scope": [
+    "dimensions",
+    "aspect_ratio",
+    "channels",
+    "intensity_statistics",
+    "automatic_anomaly_candidates"
+  ],
+  "notes": [
+    "Las imágenes originales no se modifican.",
+    "Las intensidades se calculan tras convertir cada imagen a escala de grises.",
+    "Las alertas son candidatos para revisión visual, no decisiones de eliminación."
+  ]
+}

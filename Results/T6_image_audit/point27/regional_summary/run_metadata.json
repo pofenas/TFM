@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-23T19:04:30+01:00",
+  "n_images": 39993,
+  "n_nonexact_candidate_pairs": 2106,
+  "distances": [
+    0,
+    2,
+    4
+  ],
+  "scope": "Nonidentical-file candidate pairs from point27; not visually confirmed duplicates",
+  "denominators": {
+    "same_region": "n * (n - 1) / 2",
+    "different_regions": "n_a * n_b",
+    "cross_partition": "All possible pairs minus possible pairs within the same partition",
+    "image_percentage": "Unique images from the region participating in candidates / all images from that region"
+  },
+  "notes": [
+    "Per-million rates are candidate frequencies, not diagnostic false-positive rates.",
+    "Candidate pairs involving two different regions are counted once for each region in the regional table.",
+    "Region-pair tables count every pair exactly once.",
+    "The matrix is upper triangular, not symmetric.",
+    "Distance-specific rates use the same denominator; sum them to obtain the rate for distance <= 4.",
+    "Possible-pair denominators include exact-file pairs; candidate numerators exclude them.",
+    "No exclusions or partition changes were applied."
+  ]
+}

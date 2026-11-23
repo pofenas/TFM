@@ -1,0 +1,4 @@
+partition,images_before,images_excluded,images_after,studies_before,studies_after,patients_before,patients_after
+train_internal,31342,8,31334,11455,11451,9507,9505
+val_internal,5455,0,5455,2002,2002,1677,1677
+test_final,3196,0,3196,1199,1199,783,783

@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-11-23T20:27:47.176731+01:00",
+  "status": "inspection_generated",
+  "n_duplicate_pairs": 11,
+  "n_affected_studies": 12,
+  "n_affected_images": 50,
+  "same_study_duplicate_pairs": 10,
+  "cross_study_duplicate_pairs": 1,
+  "cross_patient_duplicate_pairs": 1,
+  "note": "Inspection only; no exclusions or list changes have been applied",
+  "outputs": [
+    "affected_study_summary.csv",
+    "within_study_sha_duplicates.csv",
+    "within_study_phash_duplicates.csv",
+    "cross_study_sha_duplicates.csv",
+    "cross_study_phash_duplicates.csv",
+    "study_sheet_index.csv",
+    "study_sheets/"
+  ]
+}

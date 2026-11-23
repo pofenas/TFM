@@ -1,0 +1,4 @@
+﻿partition_a,partition_b,n_shared_duplicate_groups,n_images_a,n_images_b,n_matching_image_pairs
+train_internal,val_internal,2,2,2,2
+train_internal,test_final,1,1,1,1
+val_internal,test_final,0,0,0,0

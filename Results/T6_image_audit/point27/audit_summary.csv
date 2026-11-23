@@ -1,0 +1,2 @@
+﻿n_images,n_candidate_pairs_all,n_exact_file_pairs,n_nonexact_candidate_pairs,n_cross_partition_nonexact_pairs,n_cross_patient_nonexact_pairs,n_label_conflict_nonexact_pairs,n_unique_phashes
+39993,2111,5,2106,703,1849,694,39956

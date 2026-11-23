@@ -1,0 +1,9 @@
+﻿study_key,partition,patient_id,region,label,n_images
+patient04009|XR_FINGER|study1,train_internal,patient04009,XR_FINGER,0,4
+patient04296|XR_FINGER|study1,train_internal,patient04296,XR_FINGER,0,4
+patient06960|XR_WRIST|study2,train_internal,patient06960,XR_WRIST,0,1
+patient07840|XR_WRIST|study1,train_internal,patient07840,XR_WRIST,0,1
+patient07840|XR_WRIST|study2,train_internal,patient07840,XR_WRIST,0,3
+patient08556|XR_WRIST|study1,train_internal,patient08556,XR_WRIST,0,2
+patient08915|XR_WRIST|study1,val_internal,patient08915,XR_WRIST,0,2
+patient11359|XR_WRIST|study1,test_final,patient11359,XR_WRIST,0,1

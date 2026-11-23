@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-11-23T18:16:41+01:00",
+  "n_images": 39993,
+  "counts_by_partition": {
+    "train_internal": 31342,
+    "val_internal": 5455,
+    "test_final": 3196
+  },
+  "source_column_mapping": {
+    "gray_mean": "mean_intensity",
+    "gray_std": "std_intensity",
+    "gray_p01": "p01_intensity",
+    "gray_p05": "p05_intensity",
+    "gray_p25": "p25_intensity",
+    "gray_p50": "p50_intensity",
+    "gray_p75": "p75_intensity",
+    "gray_p95": "p95_intensity",
+    "gray_p99": "p99_intensity"
+  },
+  "derived_metric": {
+    "gray_p99_minus_p01": "gray_p99 - gray_p01"
+  },
+  "analysis_unit": "Image",
+  "aggregation": "Each image contributes equally. No pooling of all pixels across images.",
+  "source_intensity_scale": "Preserved without rescaling; verify the original audit script for the exact conversion and scale.",
+  "percentiles_in_summary_tables": "Percentiles across image-level metric values; pandas linear interpolation.",
+  "std_between_images": "Sample standard deviation across images, ddof=1; distinct from gray_std within each image.",
+  "notes": [
+    "Original images were not reopened or modified.",
+    "No normalization parameters for training were fitted.",
+    "No images were excluded by this script.",
+    "Figures pool the three analysis partitions."
+  ],
+  "input_sha256": {
+    "Results/T6_image_audit/image_content_metrics.csv": "b9d8730d90884e3bacac81600c7737af9cf0324aa8d39b2d0f7dafc448e66caf",
+    "Data/splits_v3_filtered/train_internal_images.csv": "ec7cda9bedac004b2374b1ce0cbaf300fed621c8534b115f32d1065f4d064ca2",
+    "Data/splits_v3_filtered/val_internal_images.csv": "be42462056ad6a03547ee196904dc5d86d70d7fdad305abdc1d1716eb2149a77",
+    "Data/splits_v3_filtered/test_final_images.csv": "1b0b9dc703d32799b0ae08971690ae3c2bfc816787ed44d6ce788eb4f7e25fdb"
+  }
+}

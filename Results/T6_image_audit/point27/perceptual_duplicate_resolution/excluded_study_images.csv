@@ -1,0 +1,9 @@
+﻿original_partition,region,patient_id,study_id,study_number,study_key,study_path,label,image_path,partition
+train,XR_FOREARM,patient02242,study1,1,patient02242|XR_FOREARM|study1,train/XR_FOREARM/patient02242/study1_positive,1,Data/MURA-v1.1_files/train/XR_FOREARM/patient02242/study1_positive/image1.png,train_internal
+train,XR_FOREARM,patient02242,study1,1,patient02242|XR_FOREARM|study1,train/XR_FOREARM/patient02242/study1_positive,1,Data/MURA-v1.1_files/train/XR_FOREARM/patient02242/study1_positive/image2.png,train_internal
+train,XR_FOREARM,patient02242,study1,1,patient02242|XR_FOREARM|study1,train/XR_FOREARM/patient02242/study1_positive,1,Data/MURA-v1.1_files/train/XR_FOREARM/patient02242/study1_positive/image3.png,train_internal
+train,XR_FOREARM,patient02242,study1,1,patient02242|XR_FOREARM|study1,train/XR_FOREARM/patient02242/study1_positive,1,Data/MURA-v1.1_files/train/XR_FOREARM/patient02242/study1_positive/image4.png,train_internal
+train,XR_WRIST,patient06732,study1,1,patient06732|XR_WRIST|study1,train/XR_WRIST/patient06732/study1_positive,1,Data/MURA-v1.1_files/train/XR_WRIST/patient06732/study1_positive/image1.png,train_internal
+train,XR_WRIST,patient06732,study1,1,patient06732|XR_WRIST|study1,train/XR_WRIST/patient06732/study1_positive,1,Data/MURA-v1.1_files/train/XR_WRIST/patient06732/study1_positive/image2.png,train_internal
+train,XR_WRIST,patient06732,study1,1,patient06732|XR_WRIST|study1,train/XR_WRIST/patient06732/study1_positive,1,Data/MURA-v1.1_files/train/XR_WRIST/patient06732/study1_positive/image3.png,train_internal
+train,XR_WRIST,patient06732,study1,1,patient06732|XR_WRIST|study1,train/XR_WRIST/patient06732/study1_positive,1,Data/MURA-v1.1_files/train/XR_WRIST/patient06732/study1_positive/image4.png,train_internal
