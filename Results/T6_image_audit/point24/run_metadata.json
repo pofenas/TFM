@@ -1,10 +1,10 @@
 {
-  "created_at": "2026-11-23T18:01:20+01:00",
+  "created_at": "2026-11-26T14:18:29+01:00",
   "scope": "Filtered analysis dataset",
-  "n_images": 39993,
+  "n_images": 39967,
   "counts_by_partition": {
-    "train_internal": 31342,
-    "val_internal": 5455,
+    "train_internal": 31319,
+    "val_internal": 5452,
     "test_final": 3196
   },
   "aspect_ratio_definition": "width / height",
@@ -19,8 +19,8 @@
   ],
   "input_sha256": {
     "Results/T6_image_audit/image_content_metrics.csv": "b9d8730d90884e3bacac81600c7737af9cf0324aa8d39b2d0f7dafc448e66caf",
-    "Data/splits_v3_filtered/train_internal_images.csv": "ec7cda9bedac004b2374b1ce0cbaf300fed621c8534b115f32d1065f4d064ca2",
-    "Data/splits_v3_filtered/val_internal_images.csv": "be42462056ad6a03547ee196904dc5d86d70d7fdad305abdc1d1716eb2149a77",
-    "Data/splits_v3_filtered/test_final_images.csv": "1b0b9dc703d32799b0ae08971690ae3c2bfc816787ed44d6ce788eb4f7e25fdb"
+    "Data/splits_v5_perceptual_deduplicated/train_internal_images.csv": "cf3268bc3948275691c555540d963245771f61f7a7671a8901c94d8b74a94a8e",
+    "Data/splits_v5_perceptual_deduplicated/val_internal_images.csv": "47bfd324f71608c31e0c69c738a0ff83ede1db3c13d467e3f118e24b6e92b7cf",
+    "Data/splits_v5_perceptual_deduplicated/test_final_images.csv": "1b0b9dc703d32799b0ae08971690ae3c2bfc816787ed44d6ce788eb4f7e25fdb"
   }
 }

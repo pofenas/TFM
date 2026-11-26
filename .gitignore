@@ -1,3 +1,24 @@
-#Dejamos los ficheros descomprimidos fuera del repositorio?
-MURA-v1.1_files
+# Archivos originales de MURA: no versionar imágenes ni archivo comprimido
+MURA-v1.1_files/
 MURA-v1.1_files.zip
+
+# Entornos virtuales y cachés de Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos grandes generados que no deben entrar en Git
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.tar.gz
+*.7z

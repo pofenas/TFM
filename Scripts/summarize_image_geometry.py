@@ -31,12 +31,12 @@ ROOT = Path(__file__).resolve().parents[1]
 METRICS_PATH = (
     ROOT / "Results" / "T6_image_audit" / "image_content_metrics.csv"
 )
-SPLIT_DIR = ROOT / "Data" / "splits_v3_filtered"
+SPLIT_DIR = ROOT / "Data" / "splits_v5_perceptual_deduplicated"
 OUTPUT_DIR = ROOT / "Results" / "T6_image_audit" / "point24"
 
 EXPECTED_COUNTS = {
-    "train_internal": 31342,
-    "val_internal": 5455,
+    "train_internal": 31319,
+    "val_internal": 5452,
     "test_final": 3196,
 }
 

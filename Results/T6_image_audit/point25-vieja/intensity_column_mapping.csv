@@ -1,0 +1,10 @@
+﻿output_metric,source_column
+gray_mean,mean_intensity
+gray_std,std_intensity
+gray_p01,p01_intensity
+gray_p05,p05_intensity
+gray_p25,p25_intensity
+gray_p50,p50_intensity
+gray_p75,p75_intensity
+gray_p95,p95_intensity
+gray_p99,p99_intensity
