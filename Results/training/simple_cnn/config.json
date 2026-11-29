@@ -1,0 +1,19 @@
+{
+  "model": "simple_cnn",
+  "epochs": 30,
+  "patience": 5,
+  "batch_size": 64,
+  "lr": 0.001,
+  "workers": 8,
+  "seed": 2026,
+  "optimizer": "Adam",
+  "loss": "BCEWithLogitsLoss",
+  "monitor": "val_auroc_study (media de probabilidades por estudio)",
+  "scheduler": "ReduceLROnPlateau(mode=max, factor=0.5, patience=2)",
+  "n_train_images": 31319,
+  "n_val_images": 5452,
+  "torch": "2.8.0+cu128",
+  "torchvision": "0.23.0+cu128",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "started_at": "2026-11-29T11:22:47"
+}

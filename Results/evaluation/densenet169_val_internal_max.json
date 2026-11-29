@@ -1,0 +1,9 @@
+{
+  "aggregation": "max",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "prevalence_images": 0.4057226705796038,
+  "prevalence_studies": 0.38311688311688313,
+  "auroc_study_max": 0.8688396349413298,
+  "auprc_study_max": 0.8324546254721559
+}

@@ -1,0 +1,34 @@
+nohup: ignoring input
+{'model': 'simple_cnn', 'epochs': 30, 'patience': 5, 'batch_size': 64, 'lr': 0.001, 'workers': 8, 'seed': 2026, 'optimizer': 'Adam', 'loss': 'BCEWithLogitsLoss', 'monitor': 'val_auroc_study (media de probabilidades por estudio)', 'scheduler': 'ReduceLROnPlateau(mode=max, factor=0.5, patience=2)', 'n_train_images': 31319, 'n_val_images': 5452, 'torch': '2.8.0+cu128', 'torchvision': '0.23.0+cu128', 'gpu': 'NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb', 'started_at': '2026-11-29T11:22:47'}
+{'epoch': 1, 'train_loss': 0.66258, 'val_loss': 0.66108, 'val_auroc_image': np.float64(0.60517), 'val_auroc_study': np.float64(0.62996), 'lr': 0.001, 'epoch_seconds': 40.8, 'peak_gpu_memory_mib': 1123}
+{'epoch': 2, 'train_loss': 0.64579, 'val_loss': 0.63883, 'val_auroc_image': np.float64(0.66181), 'val_auroc_study': np.float64(0.70103), 'lr': 0.001, 'epoch_seconds': 39.2, 'peak_gpu_memory_mib': 1123}
+{'epoch': 3, 'train_loss': 0.63457, 'val_loss': 0.72209, 'val_auroc_image': np.float64(0.66233), 'val_auroc_study': np.float64(0.68908), 'lr': 0.001, 'epoch_seconds': 39.0, 'peak_gpu_memory_mib': 1123}
+{'epoch': 4, 'train_loss': 0.62636, 'val_loss': 0.63236, 'val_auroc_image': np.float64(0.69719), 'val_auroc_study': np.float64(0.73147), 'lr': 0.001, 'epoch_seconds': 39.3, 'peak_gpu_memory_mib': 1123}
+{'epoch': 5, 'train_loss': 0.61817, 'val_loss': 0.61069, 'val_auroc_image': np.float64(0.71819), 'val_auroc_study': np.float64(0.75686), 'lr': 0.001, 'epoch_seconds': 39.3, 'peak_gpu_memory_mib': 1123}
+{'epoch': 6, 'train_loss': 0.61188, 'val_loss': 0.88195, 'val_auroc_image': np.float64(0.68932), 'val_auroc_study': np.float64(0.7264), 'lr': 0.001, 'epoch_seconds': 39.2, 'peak_gpu_memory_mib': 1123}
+{'epoch': 7, 'train_loss': 0.60746, 'val_loss': 0.65111, 'val_auroc_image': np.float64(0.71315), 'val_auroc_study': np.float64(0.74992), 'lr': 0.001, 'epoch_seconds': 39.2, 'peak_gpu_memory_mib': 1123}
+{'epoch': 8, 'train_loss': 0.60226, 'val_loss': 0.66096, 'val_auroc_image': np.float64(0.70476), 'val_auroc_study': np.float64(0.74062), 'lr': 0.0005, 'epoch_seconds': 39.1, 'peak_gpu_memory_mib': 1123}
+{'epoch': 9, 'train_loss': 0.58865, 'val_loss': 0.58503, 'val_auroc_image': np.float64(0.73539), 'val_auroc_study': np.float64(0.77031), 'lr': 0.0005, 'epoch_seconds': 39.1, 'peak_gpu_memory_mib': 1123}
+{'epoch': 10, 'train_loss': 0.5848, 'val_loss': 0.62089, 'val_auroc_image': np.float64(0.72605), 'val_auroc_study': np.float64(0.75981), 'lr': 0.0005, 'epoch_seconds': 39.0, 'peak_gpu_memory_mib': 1123}
+{'epoch': 11, 'train_loss': 0.58432, 'val_loss': 0.59781, 'val_auroc_image': np.float64(0.7304), 'val_auroc_study': np.float64(0.76571), 'lr': 0.0005, 'epoch_seconds': 39.2, 'peak_gpu_memory_mib': 1123}
+{'epoch': 12, 'train_loss': 0.57963, 'val_loss': 0.5803, 'val_auroc_image': np.float64(0.74199), 'val_auroc_study': np.float64(0.77682), 'lr': 0.0005, 'epoch_seconds': 39.5, 'peak_gpu_memory_mib': 1123}
+{'epoch': 13, 'train_loss': 0.57901, 'val_loss': 0.57489, 'val_auroc_image': np.float64(0.7484), 'val_auroc_study': np.float64(0.7863), 'lr': 0.0005, 'epoch_seconds': 39.3, 'peak_gpu_memory_mib': 1123}
+{'epoch': 14, 'train_loss': 0.57569, 'val_loss': 0.57476, 'val_auroc_image': np.float64(0.74604), 'val_auroc_study': np.float64(0.78167), 'lr': 0.0005, 'epoch_seconds': 39.1, 'peak_gpu_memory_mib': 1123}
+{'epoch': 15, 'train_loss': 0.57342, 'val_loss': 0.57963, 'val_auroc_image': np.float64(0.7502), 'val_auroc_study': np.float64(0.78499), 'lr': 0.0005, 'epoch_seconds': 39.5, 'peak_gpu_memory_mib': 1123}
+{'epoch': 16, 'train_loss': 0.56957, 'val_loss': 0.56861, 'val_auroc_image': np.float64(0.75452), 'val_auroc_study': np.float64(0.78959), 'lr': 0.0005, 'epoch_seconds': 39.3, 'peak_gpu_memory_mib': 1123}
+{'epoch': 17, 'train_loss': 0.56582, 'val_loss': 0.57275, 'val_auroc_image': np.float64(0.75682), 'val_auroc_study': np.float64(0.79015), 'lr': 0.0005, 'epoch_seconds': 39.1, 'peak_gpu_memory_mib': 1123}
+{'epoch': 18, 'train_loss': 0.56169, 'val_loss': 0.61549, 'val_auroc_image': np.float64(0.74026), 'val_auroc_study': np.float64(0.77451), 'lr': 0.0005, 'epoch_seconds': 39.3, 'peak_gpu_memory_mib': 1123}
+{'epoch': 19, 'train_loss': 0.5595, 'val_loss': 0.56072, 'val_auroc_image': np.float64(0.76674), 'val_auroc_study': np.float64(0.80293), 'lr': 0.0005, 'epoch_seconds': 39.4, 'peak_gpu_memory_mib': 1123}
+{'epoch': 20, 'train_loss': 0.5576, 'val_loss': 0.58711, 'val_auroc_image': np.float64(0.75399), 'val_auroc_study': np.float64(0.78923), 'lr': 0.0005, 'epoch_seconds': 39.3, 'peak_gpu_memory_mib': 1123}
+{'epoch': 21, 'train_loss': 0.55134, 'val_loss': 0.60563, 'val_auroc_image': np.float64(0.74477), 'val_auroc_study': np.float64(0.77774), 'lr': 0.0005, 'epoch_seconds': 39.3, 'peak_gpu_memory_mib': 1123}
+{'epoch': 22, 'train_loss': 0.55257, 'val_loss': 0.57922, 'val_auroc_image': np.float64(0.76707), 'val_auroc_study': np.float64(0.80524), 'lr': 0.0005, 'epoch_seconds': 39.1, 'peak_gpu_memory_mib': 1123}
+{'epoch': 23, 'train_loss': 0.54882, 'val_loss': 0.55806, 'val_auroc_image': np.float64(0.76323), 'val_auroc_study': np.float64(0.79915), 'lr': 0.0005, 'epoch_seconds': 39.4, 'peak_gpu_memory_mib': 1123}
+{'epoch': 24, 'train_loss': 0.54631, 'val_loss': 0.60101, 'val_auroc_image': np.float64(0.75655), 'val_auroc_study': np.float64(0.78795), 'lr': 0.0005, 'epoch_seconds': 39.4, 'peak_gpu_memory_mib': 1123}
+{'epoch': 25, 'train_loss': 0.54455, 'val_loss': 0.56302, 'val_auroc_image': np.float64(0.77035), 'val_auroc_study': np.float64(0.80398), 'lr': 0.00025, 'epoch_seconds': 39.2, 'peak_gpu_memory_mib': 1123}
+{'epoch': 26, 'train_loss': 0.53468, 'val_loss': 0.5644, 'val_auroc_image': np.float64(0.77908), 'val_auroc_study': np.float64(0.81399), 'lr': 0.00025, 'epoch_seconds': 39.1, 'peak_gpu_memory_mib': 1123}
+{'epoch': 27, 'train_loss': 0.53246, 'val_loss': 0.5759, 'val_auroc_image': np.float64(0.78297), 'val_auroc_study': np.float64(0.81915), 'lr': 0.00025, 'epoch_seconds': 39.1, 'peak_gpu_memory_mib': 1123}
+{'epoch': 28, 'train_loss': 0.52973, 'val_loss': 0.54497, 'val_auroc_image': np.float64(0.78465), 'val_auroc_study': np.float64(0.81768), 'lr': 0.00025, 'epoch_seconds': 39.2, 'peak_gpu_memory_mib': 1123}
+{'epoch': 29, 'train_loss': 0.52786, 'val_loss': 0.57683, 'val_auroc_image': np.float64(0.78399), 'val_auroc_study': np.float64(0.82237), 'lr': 0.00025, 'epoch_seconds': 39.1, 'peak_gpu_memory_mib': 1123}
+{'epoch': 30, 'train_loss': 0.52732, 'val_loss': 0.5405, 'val_auroc_image': np.float64(0.7841), 'val_auroc_study': np.float64(0.81673), 'lr': 0.00025, 'epoch_seconds': 39.2, 'peak_gpu_memory_mib': 1123}
+matplotlib no disponible: se omiten las curvas.
+{'best_epoch': 29, 'best_val_auroc_study': np.float64(0.82237), 'epochs_run': 30, 'stop_reason': 'max_epochs', 'total_seconds': 1179.0, 'finished_at': '2026-11-29T11:42:26'}

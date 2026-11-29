@@ -1,0 +1,97 @@
+AUDITORÍA DESCRIPTIVA - MURA v1.1
+============================================================
+Imágenes totales: 40005
+Estudios totales: 14656
+Pacientes únicos: 11967
+Imágenes con archivo existente: 40005
+Imágenes con archivo inexistente: 0
+Rutas duplicadas: 0
+
+SPLIT: TRAIN
+Imágenes: 36808
+Estudios: 13457
+Pacientes: 11184
+Recuento por etiqueta:
+label_text
+negative    21935
+positive    14873
+Proporción por etiqueta:
+label_text
+negative    59.59
+positive    40.41
+Recuento por región anatómica:
+region
+XR_WRIST       9752
+XR_SHOULDER    8379
+XR_HAND        5543
+XR_FINGER      5106
+XR_ELBOW       4931
+XR_FOREARM     1825
+XR_HUMERUS     1272
+
+SPLIT: VALID
+Imágenes: 3197
+Estudios: 1199
+Pacientes: 783
+Recuento por etiqueta:
+label_text
+negative    1667
+positive    1530
+Proporción por etiqueta:
+label_text
+negative    52.14
+positive    47.86
+Recuento por región anatómica:
+region
+XR_WRIST       659
+XR_SHOULDER    563
+XR_ELBOW       465
+XR_FINGER      461
+XR_HAND        460
+XR_FOREARM     301
+XR_HUMERUS     288
+
+RESUMEN POR ESTUDIO
+------------------------------------------------------------
+partition      region  n_studies  n_patients  n_negative  n_positive  prop_positive
+    train    XR_ELBOW       1754        1711        1094         660         0.3763
+    train   XR_FINGER       1935        1865        1280         655         0.3385
+    train  XR_FOREARM        877         865         590         287         0.3273
+    train     XR_HAND       2018        1945        1497         521         0.2582
+    train  XR_HUMERUS        592         587         321         271         0.4578
+    train XR_SHOULDER       2821        2694        1364        1457         0.5165
+    train    XR_WRIST       3460        3267        2134        1326         0.3832
+    valid    XR_ELBOW        158         152          92          66         0.4177
+    valid   XR_FINGER        175         166          92          83         0.4743
+    valid  XR_FOREARM        133         129          69          64         0.4812
+    valid     XR_HAND        167         159         101          66         0.3952
+    valid  XR_HUMERUS        135         132          68          67         0.4963
+    valid XR_SHOULDER        194         173          99          95         0.4897
+    valid    XR_WRIST        237         207         140          97         0.4093
+
+RESUMEN POR IMAGEN
+------------------------------------------------------------
+partition      region  n_images  n_negative  n_positive  prop_positive
+    train    XR_ELBOW      4931        2925        2006         0.4068
+    train   XR_FINGER      5106        3138        1968         0.3854
+    train  XR_FOREARM      1825        1164         661         0.3622
+    train     XR_HAND      5543        4059        1484         0.2677
+    train  XR_HUMERUS      1272         673         599         0.4709
+    train XR_SHOULDER      8379        4211        4168         0.4974
+    train    XR_WRIST      9752        5765        3987         0.4088
+    valid    XR_ELBOW       465         235         230         0.4946
+    valid   XR_FINGER       461         214         247         0.5358
+    valid  XR_FOREARM       301         150         151         0.5017
+    valid     XR_HAND       460         271         189         0.4109
+    valid  XR_HUMERUS       288         148         140         0.4861
+    valid XR_SHOULDER       563         285         278         0.4938
+    valid    XR_WRIST       659         364         295         0.4476
+
+COMPROBACIONES DE SOLAPAMIENTO
+------------------------------------------------------------
+n_patients_train: 11184
+n_patients_valid: 783
+n_patients_shared: 0
+n_studies_train: 13457
+n_studies_valid: 1199
+n_studies_shared: 0

@@ -141,8 +141,6 @@ def build_training_transform():
     return transforms.Compose(
         [
             ResizeWithPadding(IMAGE_SIZE),
-            transforms.ToTensor(),
-            NormalizePerImage(),
             transforms.RandomAffine(
                 degrees=10,
                 translate=(0.05, 0.05),
@@ -153,6 +151,8 @@ def build_training_transform():
                 brightness=0.1,
                 contrast=0.1,
             ),
+            transforms.ToTensor(),
+            NormalizePerImage(),
         ]
     )
 def build_evaluation_transform():

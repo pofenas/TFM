@@ -1,0 +1,5 @@
+model,epoch,train_loss,val_loss,val_accuracy_at_0.5,epoch_seconds,peak_gpu_memory_mib
+simple_cnn,1,0.6945,0.6896,0.53,1.3,296
+simple_cnn,2,0.6644,0.6745,0.57,0.9,296
+densenet169,1,0.6638,0.7002,0.63,3.3,2602
+densenet169,2,0.5557,0.6104,0.71,2.8,2602

@@ -1,0 +1,7 @@
+{
+  "model": "densenet169",
+  "checkpoint": "/workspace/TFM/checkpoints/densenet169_best.pt",
+  "manifest": "/workspace/TFM/Data/splits_v5_perceptual_deduplicated/test_final_images.csv",
+  "n_images": 3196,
+  "output": "/workspace/TFM/Results/predictions/test_final_densenet169.csv"
+}

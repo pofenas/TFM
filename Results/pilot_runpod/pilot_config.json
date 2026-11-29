@@ -1,0 +1,11 @@
+{
+  "seed": 2026,
+  "n_train": 500,
+  "n_val": 100,
+  "batch_size": 16,
+  "epochs": 2,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "loss": "BCEWithLogitsLoss",
+  "num_workers": 4
+}
