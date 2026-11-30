@@ -1,0 +1,26 @@
+{
+  "model": "densenet169",
+  "partition": "val_internal",
+  "aggregation": "mean",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "n_positive_studies": 767,
+  "n_negative_studies": 1235,
+  "prevalence_studies": 0.38311688311688313,
+  "n_bootstraps_requested": 2000,
+  "seed": 42,
+  "auc_roc": {
+    "point_estimate": 0.8718610285617766,
+    "bootstrap_mean": 0.8715201304043015,
+    "ci_95_lower": 0.8544766417753281,
+    "ci_95_upper": 0.8889350293681594,
+    "n_valid_bootstraps": 2000
+  },
+  "auc_pr": {
+    "point_estimate": 0.8360342452192507,
+    "bootstrap_mean": 0.8360736053815812,
+    "ci_95_lower": 0.8087500062974404,
+    "ci_95_upper": 0.8610926364033138,
+    "n_valid_bootstraps": 2000
+  }
+}

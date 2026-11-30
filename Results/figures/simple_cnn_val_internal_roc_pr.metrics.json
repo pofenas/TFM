@@ -1,0 +1,8 @@
+{
+  "aggregation": "mean",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "auroc_study_mean": 0.8223722479400788,
+  "auprc_study_mean": 0.7609633393223356,
+  "figure": "../Results/figures/simple_cnn_val_internal_roc_pr.png"
+}

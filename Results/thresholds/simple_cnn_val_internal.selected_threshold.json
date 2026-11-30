@@ -1,0 +1,20 @@
+{
+  "aggregation": "mean",
+  "partition": "val_internal",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "prevalence_studies": 0.38311688311688313,
+  "min_sensitivity": 0.95,
+  "selected_threshold": 0.14,
+  "selected_metrics": {
+    "sensitivity": 0.9517601043024772,
+    "specificity": 0.345748987854251,
+    "ppv": 0.47464239271781533,
+    "npv": 0.9202586206896551,
+    "tp": 730,
+    "tn": 427,
+    "fp": 808,
+    "fn": 37
+  },
+  "threshold_table": "../Results/thresholds/simple_cnn_val_internal.thresholds.csv"
+}

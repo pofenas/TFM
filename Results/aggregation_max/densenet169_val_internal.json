@@ -1,0 +1,18 @@
+{
+  "model": "densenet169",
+  "partition": "val_internal",
+  "results": {
+    "mean": {
+      "auc_roc": 0.8718610285617766,
+      "auc_pr": 0.8360342452192507,
+      "n_studies": 2002,
+      "n_positive_studies": 767
+    },
+    "max": {
+      "auc_roc": 0.8688396349413298,
+      "auc_pr": 0.8324546254721559,
+      "n_studies": 2002,
+      "n_positive_studies": 767
+    }
+  }
+}

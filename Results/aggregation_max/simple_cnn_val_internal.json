@@ -1,0 +1,18 @@
+{
+  "model": "simple_cnn",
+  "partition": "val_internal",
+  "results": {
+    "mean": {
+      "auc_roc": 0.8223722479400788,
+      "auc_pr": 0.7609633393223356,
+      "n_studies": 2002,
+      "n_positive_studies": 767
+    },
+    "max": {
+      "auc_roc": 0.8127348257314635,
+      "auc_pr": 0.7531940028009221,
+      "n_studies": 2002,
+      "n_positive_studies": 767
+    }
+  }
+}

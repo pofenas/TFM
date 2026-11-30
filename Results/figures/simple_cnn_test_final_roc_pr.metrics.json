@@ -1,0 +1,8 @@
+{
+  "aggregation": "mean",
+  "n_images": 3196,
+  "n_studies": 1199,
+  "auroc_study_mean": 0.8092728714519513,
+  "auprc_study_mean": 0.8022316565559132,
+  "figure": "../Results/figures/simple_cnn_test_final_roc_pr.png"
+}

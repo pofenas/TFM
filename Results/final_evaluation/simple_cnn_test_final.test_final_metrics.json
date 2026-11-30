@@ -1,0 +1,25 @@
+{
+  "partition": "test_final",
+  "aggregation": "mean",
+  "threshold": 0.14,
+  "threshold_source": "val_internal",
+  "n_images": 3196,
+  "n_studies": 1199,
+  "prevalence_studies": 0.4487072560467056,
+  "confusion_matrix": {
+    "true_negative": 242,
+    "false_positive": 419,
+    "false_negative": 45,
+    "true_positive": 493
+  },
+  "metrics": {
+    "sensitivity": 0.9163568773234201,
+    "specificity": 0.3661119515885023,
+    "precision": 0.5405701754385965,
+    "negative_predictive_value": 0.8432055749128919,
+    "f1": 0.68,
+    "balanced_accuracy": 0.6412344144559612,
+    "accuracy": 0.6130108423686406
+  },
+  "figure": "../Results/final_evaluation/simple_cnn_test_final.confusion_matrix.png"
+}

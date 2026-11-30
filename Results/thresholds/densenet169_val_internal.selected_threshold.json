@@ -1,0 +1,20 @@
+{
+  "aggregation": "mean",
+  "partition": "val_internal",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "prevalence_studies": 0.38311688311688313,
+  "min_sensitivity": 0.95,
+  "selected_threshold": 0.032,
+  "selected_metrics": {
+    "sensitivity": 0.9504563233376793,
+    "specificity": 0.3838056680161943,
+    "ppv": 0.489261744966443,
+    "npv": 0.92578125,
+    "tp": 729,
+    "tn": 474,
+    "fp": 761,
+    "fn": 38
+  },
+  "threshold_table": "../Results/thresholds/densenet169_val_internal.thresholds.csv"
+}

@@ -1,0 +1,8 @@
+{
+  "aggregation": "mean",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "auroc_study_mean": 0.8718610285617766,
+  "auprc_study_mean": 0.8360342452192507,
+  "figure": "../Results/figures/densenet169_val_internal_roc_pr.png"
+}

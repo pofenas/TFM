@@ -1,0 +1,8 @@
+{
+  "aggregation": "mean",
+  "n_images": 3196,
+  "n_studies": 1199,
+  "auroc_study_mean": 0.8668458851914133,
+  "auprc_study_mean": 0.8628234116324254,
+  "figure": "../Results/figures/densenet169_test_final_roc_pr.png"
+}

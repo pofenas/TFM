@@ -1,0 +1,28 @@
+{
+  "partition": "test_final",
+  "aggregation": "mean",
+  "cnn_threshold": 0.14,
+  "densenet_threshold": 0.032,
+  "threshold_source": "val_internal",
+  "n_studies": 1199,
+  "n_pathological_studies": 538,
+  "cnn": {
+    "false_negatives": 45,
+    "false_negative_rate": 0.08364312267657993,
+    "mean_probability_false_negatives": 0.10690843416481484,
+    "csv": "../Results/false_negatives/test_final_false_negatives.cnn_false_negatives.csv"
+  },
+  "densenet169": {
+    "false_negatives": 41,
+    "false_negative_rate": 0.0762081784386617,
+    "mean_probability_false_negatives": 0.016107074190243903,
+    "csv": "../Results/false_negatives/test_final_false_negatives.densenet169_false_negatives.csv"
+  },
+  "overlap": {
+    "false_negatives_either_model": 70,
+    "false_negatives_both_models": 16,
+    "common_false_negative_rate": 0.02973977695167286,
+    "csv": "../Results/false_negatives/test_final_false_negatives.common_false_negatives.csv"
+  },
+  "all_predictions": "../Results/false_negatives/test_final_false_negatives.all_study_predictions.csv"
+}
