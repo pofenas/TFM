@@ -1,0 +1,26 @@
+{
+  "model": "vit_b16",
+  "partition": "val_internal",
+  "aggregation": "mean",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "n_positive_studies": 767,
+  "n_negative_studies": 1235,
+  "prevalence_studies": 0.38311688311688313,
+  "n_bootstraps_requested": 2000,
+  "seed": 42,
+  "auc_roc": {
+    "point_estimate": 0.8828877428753913,
+    "bootstrap_mean": 0.8824604230439329,
+    "ci_95_lower": 0.8654168066482386,
+    "ci_95_upper": 0.8988024284710583,
+    "n_valid_bootstraps": 2000
+  },
+  "auc_pr": {
+    "point_estimate": 0.848121356525805,
+    "bootstrap_mean": 0.8480345575768238,
+    "ci_95_lower": 0.8256748520857187,
+    "ci_95_upper": 0.869633832620314,
+    "n_valid_bootstraps": 2000
+  }
+}

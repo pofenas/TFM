@@ -1,0 +1,7 @@
+{
+  "model": "simple_cnn",
+  "checkpoint": "/workspace/TFM/checkpoints/simple_cnn_best.pt",
+  "manifest": "/workspace/TFM/Data/splits_v5_perceptual_deduplicated/test_final_images.csv",
+  "n_images": 3196,
+  "output": "/workspace/TFM/Results/predictions/test_final_simple_cnn.csv"
+}

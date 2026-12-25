@@ -1,0 +1,25 @@
+{
+  "partition": "test_final",
+  "aggregation": "mean",
+  "threshold": 0.074,
+  "threshold_source": "val_internal",
+  "n_images": 3196,
+  "n_studies": 1199,
+  "prevalence_studies": 0.4487072560467056,
+  "confusion_matrix": {
+    "true_negative": 241,
+    "false_positive": 420,
+    "false_negative": 27,
+    "true_positive": 511
+  },
+  "metrics": {
+    "sensitivity": 0.949814126394052,
+    "specificity": 0.36459909228441756,
+    "precision": 0.5488721804511278,
+    "negative_predictive_value": 0.8992537313432836,
+    "f1": 0.6957113682777399,
+    "balanced_accuracy": 0.6572066093392348,
+    "accuracy": 0.6271893244370309
+  },
+  "figure": "../Results/test_final/efficientnet_b3.confusion_matrix.png"
+}

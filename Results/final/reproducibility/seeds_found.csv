@@ -1,0 +1,82 @@
+origen,linea,texto
+bootstrap_all_metrics.py,14,"B, SEED = 2000, 42"
+bootstrap_all_metrics.py,104,rng = np.random.default_rng(SEED + g_i)
+bootstrap_metrics.py,36,"def bootstrap_metric(y_true, y_score, metric_function, n_bootstraps, seed):"
+bootstrap_metrics.py,37,rng = np.random.default_rng(seed)
+bootstrap_metrics.py,70,"parser.add_argument(""--seed"", type=int, default=42)"
+bootstrap_metrics.py,92,"args.seed,"
+bootstrap_metrics.py,100,"args.seed + 1,"
+bootstrap_metrics.py,113,"""seed"": int(args.seed),"
+calibration_analysis.py,22,"B, SEED, NB, EPS = 2000, 42, 10, 1e-6"
+calibration_analysis.py,146,"IDX = np.random.default_rng(SEED).integers(0, n, size=(B, n))"
+compare_models.py,13,"B, SEED = 2000, 42"
+compare_models.py,62,rng = np.random.default_rng(SEED)
+create_internal_split.py,44,SEED = 2026
+create_internal_split.py,283,rng = np.random.default_rng(SEED)
+create_internal_split.py,500,"""seed"": SEED,"
+create_stratified_visual_review_sample.py,33,SEED = 2026
+create_stratified_visual_review_sample.py,91,rng = np.random.default_rng(SEED)
+create_stratified_visual_review_sample.py,122,"random_state=rng,"
+create_stratified_visual_review_sample.py,205,<p>Semilla: {SEED}. Estudios por estrato región-etiqueta: {STUDIES_PER_STRATUM}.</p>
+generate_perceptual_review_sheets.py,40,SEED = 20261123
+generate_perceptual_review_sheets.py,258,"f""{SEED}|{value}"".encode()"
+generate_perceptual_review_sheets.py,448,"""seed"": SEED,"
+pilot_runpod.py,24,SEED = 2026
+pilot_runpod.py,38,def set_seed(seed):
+pilot_runpod.py,39,random.seed(seed)
+pilot_runpod.py,40,np.random.seed(seed)
+pilot_runpod.py,41,torch.manual_seed(seed)
+pilot_runpod.py,42,torch.cuda.manual_seed_all(seed)
+pilot_runpod.py,77,"subset = df.sample(n=n, random_state=SEED)"
+pilot_runpod.py,180,"{""model_state"": model.state_dict(), ""epochs"": EPOCHS, ""seed"": SEED},"
+pilot_runpod.py,187,set_seed(SEED)
+pilot_runpod.py,202,generator = torch.Generator().manual_seed(SEED)
+pilot_runpod.py,213,"""seed"": SEED, ""n_train"": N_TRAIN, ""n_val"": N_VAL,"
+pilot_runpod.py,225,set_seed(SEED)
+predict_test.py,36,torch.manual_seed(2026)
+record_environment.py,19,SEED_PATTERN = re.compile(
+record_environment.py,20,"r""seed|manual_seed|random_state|default_rng|RandomState|deterministic|benchmark"","
+record_environment.py,71,seed_rows = []
+record_environment.py,74,if SEED_PATTERN.search(line):
+record_environment.py,75,"seed_rows.append({""origen"": f.name, ""linea"": i, ""texto"": line.strip()})"
+record_environment.py,78,"def find_seed_keys(obj, path=""""):"
+record_environment.py,82,"if ""seed"" in k.lower():"
+record_environment.py,84,"yield from find_seed_keys(v, p)"
+record_environment.py,87,"yield from find_seed_keys(v, f""{path}[{i}]"")"
+record_environment.py,97,"for key, val in find_seed_keys(data):"
+record_environment.py,98,"seed_rows.append({""origen"": str(f.relative_to(ROOT)), ""linea"": key,"
+record_environment.py,100,"with open(OUT / ""seeds_found.csv"", ""w"", newline="""", encoding=""utf-8"") as fh:"
+record_environment.py,103,w.writerows(seed_rows)
+record_environment.py,125,"print(f""Lineas con semilla/determinismo encontradas: {len(seed_rows)}"")"
+train_model.py,32,"p.add_argument(""--seed"", type=int, default=2026)"
+train_model.py,36,def set_seed(seed):
+train_model.py,37,random.seed(seed)
+train_model.py,38,np.random.seed(seed)
+train_model.py,39,torch.manual_seed(seed)
+train_model.py,40,torch.cuda.manual_seed_all(seed)
+train_model.py,126,set_seed(args.seed)
+train_model.py,146,generator = torch.Generator().manual_seed(args.seed)
+Results/T6_image_audit/point27/visual_review_round2/manifest.json,seed,20261123
+Results/bootstrap/densenet169_test_final.json,seed,42
+Results/bootstrap/densenet169_test_final_bootstrap.json,seed,42
+Results/bootstrap/densenet169_val_internal.json,seed,42
+Results/bootstrap/densenet169_val_internal_bootstrap.json,seed,42
+Results/bootstrap/efficientnet_b0_test_final.json,seed,42
+Results/bootstrap/efficientnet_b0_val_internal.json,seed,42
+Results/bootstrap/efficientnet_b3_test_final.json,seed,42
+Results/bootstrap/efficientnet_b3_val_internal.json,seed,42
+Results/bootstrap/simple_cnn_test_final.json,seed,42
+Results/bootstrap/simple_cnn_test_final_bootstrap.json,seed,42
+Results/bootstrap/simple_cnn_val_internal.json,seed,42
+Results/bootstrap/simple_cnn_val_internal_bootstrap.json,seed,42
+Results/bootstrap/swin_t_test_final.json,seed,42
+Results/bootstrap/swin_t_val_internal.json,seed,42
+Results/bootstrap/vit_b16_test_final.json,seed,42
+Results/bootstrap/vit_b16_val_internal.json,seed,42
+Results/pilot_runpod/pilot_config.json,seed,2026
+Results/training/densenet169/config.json,seed,2026
+Results/training/efficientnet_b0/config.json,seed,2026
+Results/training/efficientnet_b3/config.json,seed,2026
+Results/training/simple_cnn/config.json,seed,2026
+Results/training/swin_t/config.json,seed,2026
+Results/training/vit_b16/config.json,seed,2026

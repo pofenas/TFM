@@ -1,0 +1,83 @@
+commit: 22acd30ba0c7c3665f0c6b923db2d83c193bd391
+rama: master
+remotos:
+origin	https://github.com/pofenas/TFM.git (fetch)
+origin	https://github.com/pofenas/TFM.git (push)
+cambios sin confirmar:
+D PEC3/catalogo_scripts.csv
+ D Results/training/training.zip
+ M Scripts/models_mura.py
+ M Scripts/train_model.py
+?? Results/bootstrap/densenet169_test_final.json
+?? Results/bootstrap/densenet169_val_internal.json
+?? Results/bootstrap/efficientnet_b0_test_final.json
+?? Results/bootstrap/efficientnet_b0_val_internal.json
+?? Results/bootstrap/efficientnet_b3_test_final.json
+?? Results/bootstrap/efficientnet_b3_val_internal.json
+?? Results/bootstrap/simple_cnn_test_final.json
+?? Results/bootstrap/simple_cnn_val_internal.json
+?? Results/bootstrap/swin_t_test_final.json
+?? Results/bootstrap/swin_t_val_internal.json
+?? Results/bootstrap/vit_b16_test_final.json
+?? Results/bootstrap/vit_b16_val_internal.json
+?? Results/bootstrap_all/
+?? Results/calibration/
+?? Results/comparison/
+?? Results/evaluation/densenet169_test_final_metrics.json
+?? Results/evaluation/densenet169_val_internal_metrics.json
+?? Results/evaluation/efficientnet_b0_test_final_metrics.json
+?? Results/evaluation/efficientnet_b0_val_internal_metrics.json
+?? Results/evaluation/efficientnet_b3_test_final_metrics.json
+?? Results/evaluation/efficientnet_b3_val_internal_metrics.json
+?? Results/evaluation/simple_cnn_test_final_metrics.json
+?? Results/evaluation/simple_cnn_val_internal_metrics.json
+?? Results/evaluation/swin_t_test_final_metrics.json
+?? Results/evaluation/swin_t_val_internal_metrics.json
+?? Results/evaluation/vit_b16_test_final_metrics.json
+?? Results/evaluation/vit_b16_val_internal_metrics.json
+?? Results/false_negatives/fn_by_region.csv
+?? Results/false_negatives/persistent_false_negatives.csv
+?? Results/false_negatives/region_operating_points.csv
+?? Results/false_negatives/review_false_negatives.csv
+?? Results/false_negatives/review_false_negatives.html
+?? Results/final/
+?? Results/predictions/efficientnet_b0_test_final.csv
+?? Results/predictions/efficientnet_b0_test_final.summary.json
+?? Results/predictions/efficientnet_b0_val_internal.csv
+?? Results/predictions/efficientnet_b3_test_final.csv
+?? Results/predictions/efficientnet_b3_test_final.summary.json
+?? Results/predictions/efficientnet_b3_val_internal.csv
+?? Results/predictions/swin_t_test_final.csv
+?? Results/predictions/swin_t_test_final.summary.json
+?? Results/predictions/swin_t_val_internal.csv
+?? Results/predictions/vit_b16_test_final.csv
+?? Results/predictions/vit_b16_test_final.summary.json
+?? Results/predictions/vit_b16_val_internal.csv
+?? Results/region/
+?? Results/test_final/
+?? Results/thresholds/densenet169.selected_threshold.json
+?? Results/thresholds/densenet169.thresholds.csv
+?? Results/thresholds/efficientnet_b0.selected_threshold.json
+?? Results/thresholds/efficientnet_b0.thresholds.csv
+?? Results/thresholds/efficientnet_b3.selected_threshold.json
+?? Results/thresholds/efficientnet_b3.thresholds.csv
+?? Results/thresholds/simple_cnn.selected_threshold.json
+?? Results/thresholds/simple_cnn.thresholds.csv
+?? Results/thresholds/swin_t.selected_threshold.json
+?? Results/thresholds/swin_t.thresholds.csv
+?? Results/thresholds/vit_b16.selected_threshold.json
+?? Results/thresholds/vit_b16.thresholds.csv
+?? Results/training/efficientnet_b0/
+?? Results/training/efficientnet_b3/
+?? Results/training/swin_t/
+?? Results/training/vit_b16/
+?? Scripts/.~lock.catalogo_scripts.csv#
+?? Scripts/analyze_false_negatives_all_models.py
+?? Scripts/bootstrap_all_metrics.py
+?? Scripts/calibration_analysis.py
+?? Scripts/catalogo_scripts.csv
+?? Scripts/compare_models.py
+?? Scripts/record_environment.py
+?? Scripts/review_false_negatives.py
+?? Scripts/run_evaluation.py
+?? predictions/

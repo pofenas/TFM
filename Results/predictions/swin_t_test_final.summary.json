@@ -1,0 +1,7 @@
+{
+  "model": "swin_t",
+  "checkpoint": "../checkpoints/swin_t_best.pt",
+  "manifest": "../Data/splits_v5_perceptual_deduplicated/test_final_images.csv",
+  "n_images": 3196,
+  "output": "../Results/predictions/swin_t_test_final.csv"
+}

@@ -1,0 +1,26 @@
+{
+  "model": "efficientnet_b3",
+  "partition": "val_internal",
+  "aggregation": "mean",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "n_positive_studies": 767,
+  "n_negative_studies": 1235,
+  "prevalence_studies": 0.38311688311688313,
+  "n_bootstraps_requested": 2000,
+  "seed": 42,
+  "auc_roc": {
+    "point_estimate": 0.8843467107242582,
+    "bootstrap_mean": 0.8838979468607738,
+    "ci_95_lower": 0.8664436165208951,
+    "ci_95_upper": 0.9005115636545955,
+    "n_valid_bootstraps": 2000
+  },
+  "auc_pr": {
+    "point_estimate": 0.8480306554852826,
+    "bootstrap_mean": 0.8485628673520176,
+    "ci_95_lower": 0.8209455171724862,
+    "ci_95_upper": 0.8744327541506274,
+    "n_valid_bootstraps": 2000
+  }
+}

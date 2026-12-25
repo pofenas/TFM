@@ -1,0 +1,25 @@
+{
+  "partition": "test_final",
+  "aggregation": "mean",
+  "threshold": 0.114,
+  "threshold_source": "val_internal",
+  "n_images": 3196,
+  "n_studies": 1199,
+  "prevalence_studies": 0.4487072560467056,
+  "confusion_matrix": {
+    "true_negative": 295,
+    "false_positive": 366,
+    "false_negative": 34,
+    "true_positive": 504
+  },
+  "metrics": {
+    "sensitivity": 0.9368029739776952,
+    "specificity": 0.4462934947049924,
+    "precision": 0.5793103448275863,
+    "negative_predictive_value": 0.8966565349544073,
+    "f1": 0.7159090909090908,
+    "balanced_accuracy": 0.6915482343413438,
+    "accuracy": 0.6663886572143453
+  },
+  "figure": "../Results/test_final/swin_t.confusion_matrix.png"
+}

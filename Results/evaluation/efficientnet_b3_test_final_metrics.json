@@ -1,0 +1,10 @@
+{
+  "n_images": 3196,
+  "n_studies": 1199,
+  "prevalence_images": 0.4787234042553192,
+  "prevalence_studies": 0.4487072560467056,
+  "auroc_image": 0.8747177302293466,
+  "auprc_image": 0.8794573385449084,
+  "auroc_study_mean": 0.886608664353323,
+  "auprc_study_mean": 0.8808373304635827
+}

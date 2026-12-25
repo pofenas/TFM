@@ -1,0 +1,7 @@
+model,best_epoch,best_val_auroc_study,epochs_run,stop_reason,total_seconds,finished_at
+simple_cnn,29,0.82237,30,max_epochs,1179.0,2026-11-29T11:42:26
+densenet169,7,0.87186,12,early_stopping,1929.1,2026-11-29T12:20:16
+efficientnet_b0,7,0.88572,12,early_stopping,869.6,2026-12-24T07:32:33
+efficientnet_b3,5,0.88435,10,early_stopping,1414.9,2026-12-24T07:56:12
+vit_b16,7,0.88289,12,early_stopping,3922.0,2026-12-24T09:01:38
+swin_t,11,0.89062,15,max_epochs,2445.5,2026-12-24T09:46:58

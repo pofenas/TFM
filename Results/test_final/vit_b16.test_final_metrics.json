@@ -1,0 +1,25 @@
+{
+  "partition": "test_final",
+  "aggregation": "mean",
+  "threshold": 0.14400000000000002,
+  "threshold_source": "val_internal",
+  "n_images": 3196,
+  "n_studies": 1199,
+  "prevalence_studies": 0.4487072560467056,
+  "confusion_matrix": {
+    "true_negative": 289,
+    "false_positive": 372,
+    "false_negative": 36,
+    "true_positive": 502
+  },
+  "metrics": {
+    "sensitivity": 0.9330855018587361,
+    "specificity": 0.4372163388804841,
+    "precision": 0.5743707093821511,
+    "negative_predictive_value": 0.8892307692307693,
+    "f1": 0.7110481586402267,
+    "balanced_accuracy": 0.6851509203696101,
+    "accuracy": 0.6597164303586321
+  },
+  "figure": "../Results/test_final/vit_b16.confusion_matrix.png"
+}

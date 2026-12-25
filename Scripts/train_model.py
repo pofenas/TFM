@@ -11,7 +11,7 @@ import torchvision
 from torch import nn
 from torch.utils.data import DataLoader
 
-from models_mura import build_model
+from models_mura import build_model, MODEL_NAMES
 from mura_dataset import (
     MURADataset,
     PROJECT_DIR,
@@ -23,8 +23,7 @@ from mura_dataset import (
 
 def parse_args():
     p = argparse.ArgumentParser()
-    p.add_argument("--model", required=True,
-                   choices=["simple_cnn", "densenet169"])
+    p.add_argument("--model", required=True, choices=MODEL_NAMES)
     p.add_argument("--epochs", type=int, default=30)
     p.add_argument("--patience", type=int, default=5)
     p.add_argument("--batch-size", type=int, default=64)
@@ -40,7 +39,14 @@ def set_seed(seed):
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
 
-
+def next_run_name(base_dir, name, ckpt_dir):
+    candidate, i = name, 0
+    while (base_dir / candidate).exists() or (
+        ckpt_dir / f"{candidate}_best.pt"
+    ).exists():
+        i += 1
+        candidate = f"{name}-{i}"
+    return candidate
 def auroc(y_true, scores):
     y = np.asarray(y_true).astype(int)
     ranks = pd.Series(scores).rank(method="average").to_numpy()
@@ -120,13 +126,13 @@ def main():
     set_seed(args.seed)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-    run_dir = PROJECT_DIR / "Results" / "training" / args.model
+    results_dir = PROJECT_DIR / "Results" / "training"
     ckpt_dir = PROJECT_DIR / "checkpoints"
-    if (run_dir / "metrics_by_epoch.csv").exists():
-        raise SystemExit(f"Ya existe un entrenamiento en {run_dir}. "
-                         "Renómbralo antes de repetir.")
-    run_dir.mkdir(parents=True, exist_ok=True)
+    run_name = next_run_name(results_dir, args.model, ckpt_dir)
+    run_dir = results_dir / run_name
+    run_dir.mkdir(parents=True, exist_ok=False)
     ckpt_dir.mkdir(parents=True, exist_ok=True)
+    print(f"Ejecución: {run_name}", flush=True)
 
     train_ds = MURADataset(
         SPLIT_DIR / "train_internal_images.csv",
@@ -158,6 +164,7 @@ def main():
 
     config = {
         **vars(args),
+        "run_name": run_name,
         "optimizer": "Adam",
         "loss": "BCEWithLogitsLoss",
         "monitor": "val_auroc_study (media de probabilidades por estudio)",
@@ -218,7 +225,7 @@ def main():
             torch.save(
                 {"model_state": model.state_dict(), "epoch": epoch,
                  "val_auroc_study": auc_std, "config": config},
-                ckpt_dir / f"{args.model}_best.pt",
+                ckpt_dir / f"{run_name}_best.pt",
             )
             preds = val_ds.data[
                 ["study_key", "patient_id", "region", "label", "image_path"]
@@ -233,7 +240,7 @@ def main():
 
         torch.save(
             {"model_state": model.state_dict(), "epoch": epoch},
-            ckpt_dir / f"{args.model}_last.pt",
+            ckpt_dir / f"{run_name}_last.pt",
         )
 
     summary = {

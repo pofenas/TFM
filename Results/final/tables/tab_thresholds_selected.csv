@@ -1,0 +1,7 @@
+model,aggregation,partition,n_images,n_studies,prevalence_studies,min_sensitivity,selected_threshold,threshold_table,selected_metrics.sensitivity,selected_metrics.specificity,selected_metrics.ppv,selected_metrics.npv,selected_metrics.tp,selected_metrics.tn,selected_metrics.fp,selected_metrics.fn
+simple_cnn,mean,val_internal,5452,2002,0.38311688311688313,0.95,0.14,../Results/thresholds/simple_cnn.thresholds.csv,0.9517601043024772,0.345748987854251,0.47464239271781533,0.9202586206896551,730,427,808,37
+densenet169,mean,val_internal,5452,2002,0.38311688311688313,0.95,0.032,../Results/thresholds/densenet169.thresholds.csv,0.9504563233376793,0.3838056680161943,0.489261744966443,0.92578125,729,474,761,38
+efficientnet_b0,mean,val_internal,5452,2002,0.38311688311688313,0.95,0.073,../Results/thresholds/efficientnet_b0.thresholds.csv,0.9517601043024772,0.40728744939271255,0.4993160054719562,0.9314814814814815,730,503,732,37
+efficientnet_b3,mean,val_internal,5452,2002,0.38311688311688313,0.95,0.074,../Results/thresholds/efficientnet_b3.thresholds.csv,0.9517601043024772,0.3700404858299595,0.48408488063660476,0.9251012145748988,730,457,778,37
+vit_b16,mean,val_internal,5452,2002,0.38311688311688313,0.95,0.14400000000000002,../Results/thresholds/vit_b16.thresholds.csv,0.9530638852672751,0.42995951417004047,0.5094076655052264,0.9365079365079365,731,531,704,36
+swin_t,mean,val_internal,5452,2002,0.38311688311688313,0.95,0.114,../Results/thresholds/swin_t.thresholds.csv,0.9504563233376793,0.448582995951417,0.5170212765957447,0.9358108108108109,729,554,681,38

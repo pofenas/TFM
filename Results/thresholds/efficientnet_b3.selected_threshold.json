@@ -1,0 +1,20 @@
+{
+  "aggregation": "mean",
+  "partition": "val_internal",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "prevalence_studies": 0.38311688311688313,
+  "min_sensitivity": 0.95,
+  "selected_threshold": 0.074,
+  "selected_metrics": {
+    "sensitivity": 0.9517601043024772,
+    "specificity": 0.3700404858299595,
+    "ppv": 0.48408488063660476,
+    "npv": 0.9251012145748988,
+    "tp": 730,
+    "tn": 457,
+    "fp": 778,
+    "fn": 37
+  },
+  "threshold_table": "../Results/thresholds/efficientnet_b3.thresholds.csv"
+}

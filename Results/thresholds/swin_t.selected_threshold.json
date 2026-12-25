@@ -1,0 +1,20 @@
+{
+  "aggregation": "mean",
+  "partition": "val_internal",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "prevalence_studies": 0.38311688311688313,
+  "min_sensitivity": 0.95,
+  "selected_threshold": 0.114,
+  "selected_metrics": {
+    "sensitivity": 0.9504563233376793,
+    "specificity": 0.448582995951417,
+    "ppv": 0.5170212765957447,
+    "npv": 0.9358108108108109,
+    "tp": 729,
+    "tn": 554,
+    "fp": 681,
+    "fn": 38
+  },
+  "threshold_table": "../Results/thresholds/swin_t.thresholds.csv"
+}

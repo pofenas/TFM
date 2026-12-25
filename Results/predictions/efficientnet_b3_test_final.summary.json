@@ -1,0 +1,7 @@
+{
+  "model": "efficientnet_b3",
+  "checkpoint": "../checkpoints/efficientnet_b3_best.pt",
+  "manifest": "../Data/splits_v5_perceptual_deduplicated/test_final_images.csv",
+  "n_images": 3196,
+  "output": "../Results/predictions/efficientnet_b3_test_final.csv"
+}

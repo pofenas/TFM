@@ -1,0 +1,7 @@
+{
+  "model": "vit_b16",
+  "checkpoint": "../checkpoints/vit_b16_best.pt",
+  "manifest": "../Data/splits_v5_perceptual_deduplicated/test_final_images.csv",
+  "n_images": 3196,
+  "output": "../Results/predictions/vit_b16_test_final.csv"
+}

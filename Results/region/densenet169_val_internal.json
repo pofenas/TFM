@@ -1,0 +1,55 @@
+{
+  "aggregation": "mean",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "global": {
+    "n_studies": 2002,
+    "prevalence": 0.38311688311688313,
+    "auroc_study_mean": 0.8718610285617766,
+    "auprc_study_mean": 0.8360342452192507
+  },
+  "by_region": {
+    "XR_ELBOW": {
+      "n_studies": 267,
+      "prevalence": 0.37453183520599254,
+      "auroc_study_mean": 0.8549700598802394,
+      "auprc_study_mean": 0.816329000471756
+    },
+    "XR_FINGER": {
+      "n_studies": 299,
+      "prevalence": 0.3210702341137124,
+      "auroc_study_mean": 0.8784893267651889,
+      "auprc_study_mean": 0.824662781419482
+    },
+    "XR_FOREARM": {
+      "n_studies": 128,
+      "prevalence": 0.328125,
+      "auroc_study_mean": 0.8875968992248061,
+      "auprc_study_mean": 0.8642789015029164
+    },
+    "XR_HAND": {
+      "n_studies": 295,
+      "prevalence": 0.26440677966101694,
+      "auroc_study_mean": 0.8180314309346567,
+      "auprc_study_mean": 0.6815398025980123
+    },
+    "XR_HUMERUS": {
+      "n_studies": 90,
+      "prevalence": 0.4444444444444444,
+      "auroc_study_mean": 0.925,
+      "auprc_study_mean": 0.921787164101748
+    },
+    "XR_SHOULDER": {
+      "n_studies": 419,
+      "prevalence": 0.5155131264916468,
+      "auroc_study_mean": 0.8319421638387154,
+      "auprc_study_mean": 0.8578768710428261
+    },
+    "XR_WRIST": {
+      "n_studies": 504,
+      "prevalence": 0.3869047619047619,
+      "auroc_study_mean": 0.9013691809808315,
+      "auprc_study_mean": 0.8632692020610847
+    }
+  }
+}

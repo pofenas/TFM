@@ -1,0 +1,20 @@
+{
+  "aggregation": "mean",
+  "partition": "val_internal",
+  "n_images": 5452,
+  "n_studies": 2002,
+  "prevalence_studies": 0.38311688311688313,
+  "min_sensitivity": 0.95,
+  "selected_threshold": 0.14400000000000002,
+  "selected_metrics": {
+    "sensitivity": 0.9530638852672751,
+    "specificity": 0.42995951417004047,
+    "ppv": 0.5094076655052264,
+    "npv": 0.9365079365079365,
+    "tp": 731,
+    "tn": 531,
+    "fp": 704,
+    "fn": 36
+  },
+  "threshold_table": "../Results/thresholds/vit_b16.thresholds.csv"
+}
