@@ -1,0 +1,10 @@
+etapa,particion,imagenes,pacientes,estudios,estudios_normales,estudios_anormales
+v3,train_internal,31342,9507,11455,7045,4410
+v3,val_internal,5455,1677,2002,1235,767
+v3,test_final,3196,783,1199,661,538
+v4,train_internal,31334,9505,11451,7041,4410
+v4,val_internal,5455,1677,2002,1235,767
+v4,test_final,3196,783,1199,661,538
+v5,train_internal,31319,9505,11449,7041,4408
+v5,val_internal,5452,1677,2002,1235,767
+v5,test_final,3196,783,1199,661,538
