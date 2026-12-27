@@ -24,7 +24,7 @@ COPIES = [
     ("false_negatives/persistent_false_negatives.csv", "t", "tab_fn_persistent_new_models.csv", None),
     ("false_negatives/review_false_negatives.csv", "t", "tab_fn_review_6models_min4.csv", 20),
     ("false_negatives/test_final_false_negatives.all_study_predictions.csv", "t",
-     "tab_test_study_predictions_all_models.csv", None),
+        "tab_test_study_predictions_cnn_densenet.csv", None),
     ("calibration/calibration_metrics.csv", "t", "tab_calibration_metrics.csv", None),
     ("calibration/operating_point_after_calibration.csv", "t", "tab_calibration_operating_point.csv", 6),
     ("calibration/auroc_invariance_check.csv", "t", "tab_calibration_auroc_invariance.csv", 12),
